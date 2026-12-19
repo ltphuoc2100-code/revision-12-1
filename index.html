@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Đấu Trường Tiếng Anh 12 - Mã Đề 1201 (v3)</title>
+<script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Xk6kS_i7hH970zU8v4yEjUthkS02M712oj0xYFdRAXswnCm5Ga0llmWRx71k21YF7C4yGCPlsAX-gD7qktekFIYc7wc7xPXmFaJZ6KWWIVPX8VeBNFbx3WRRb6wDyCQkGc30_alm3omBnjKhvMdWdBNT4n362ngfN-loM4JAV9C-Z0TbVKHs7ULBJCiKp07Ud_q9kPan116MfBKukLvSk219nwjq6s-R2fRrtDSh0fl2Ey_Aci_5voVtr2o7K0QOFSYr1tmrJzmh24g8t97DfbEZkkBIiImVGypEYcv9H_pbuqWQd15RMRj5lnOsL__628JgX6LquDDJ06DgtHHpBg3UtwUrcAoiEm4QF6mPjuHUMj6eyMrQSCd7m0G1hBQ4" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCbE16RTFaR1kwTW1SaE9UTTVPREprTURBd05qWXlaakl6T0dJNE1EUXpZakEzWmpVM056VXdOak16TkdReE1EQVNDeElIRUt6S3JicmNDUmdCJmZpbGVuYW1lPURhdV9UcnVvbmdfVGllbmdfQW5oXzEyX01hX0RlXzEyMDEtdjMuaHRtbCZvcGk9MTAzMTM1MDUwJmF1dGh1c2VyPTE"/><style>
+  :root {
+    --card: rgba(255,255,255,0.96);
+    --ink: #0f172a;
+    --muted: #475569;
+    --primary: #2563eb;
+    --pink: #ec4899;
+    --amber: #f59e0b;
+    --emerald: #10b981;
+    --rose: #f43f5e;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 45%, #f472b6 100%);
+    background-attachment: fixed;
+    color: var(--ink);
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 12px;
+    flex: 1;
+  }
+  .topbar {
+    position: sticky;
+    top: 8px;
+    z-index: 30;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255,255,255,0.8);
+    border-radius: 18px;
+    padding: 8px 12px;
+    box-shadow: 0 10px 25px rgba(15,23,42,0.18);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .badge {
+    padding: 5px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .b-q { background: #dbeafe; color: #1d4ed8; }
+  .b-t { background: #dcfce7; color: #15803d; }
+  .b-t.warn { background: #fee2e2; color: #b91c1c; }
+  .b-s { background: #fef3c7; color: #b45309; }
+  .b-p { background: #fae8ff; color: #a21caf; }
+  .ctl-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 5px 9px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #0f172a;
+    color: #fff;
+  }
+  .ctl-btn.off { background: #cbd5e1; color: #334155; }
+
+  .tabs-bar {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 10px 2px 6px;
+    scrollbar-width: none;
+  }
+  .tabs-bar::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex: 0 0 auto;
+    border: 2px solid rgba(255,255,255,0.75);
+    background: rgba(255,255,255,0.75);
+    color: #1e293b;
+    border-radius: 999px;
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn.active {
+    background: linear-gradient(90deg, #f97316, #ec4899);
+    color: #fff;
+    border-color: #fff;
+    box-shadow: 0 6px 16px rgba(236,72,153,0.35);
+  }
+
+  .progress-wrap {
+    height: 9px;
+    background: rgba(255,255,255,0.45);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 6px 0 12px;
+  }
+  .progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #10b981, #f59e0b, #ec4899);
+    transition: width 0.3s ease;
+  }
+
+  .card {
+    background: var(--card);
+    border-radius: 22px;
+    padding: 18px;
+    box-shadow: 0 16px 36px rgba(15,23,42,0.22);
+    border: 2px solid #fff;
+  }
+  .passage-box {
+    background: linear-gradient(180deg, #eff6ff 0%, #fdf4ff 100%);
+    border: 2px solid #93c5fd;
+    border-radius: 16px;
+    padding: 13px 14px;
+    margin-bottom: 14px;
+  }
+  .passage-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    color: #1d4ed8;
+    font-size: 13.5px;
+    cursor: pointer;
+  }
+  .passage-body {
+    margin-top: 10px;
+    max-height: 230px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #1e293b;
+    text-align: justify;
+  }
+  .passage-body p { margin: 0 0 9px; }
+  .passage-body p:last-child { margin-bottom: 0; }
+
+  .sec-tag {
+    display: inline-block;
+    background: linear-gradient(90deg, #dbeafe, #fce7f3);
+    color: #9d174d;
+    font-weight: 800;
+    font-size: 12px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .q-text {
+    font-size: 16.5px;
+    line-height: 1.55;
+    font-weight: 600;
+    margin: 0 0 14px;
+    white-space: pre-line;
+  }
+  .opts { display: grid; gap: 9px; }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    background: #f8fafc;
+    color: #0f172a;
+    border: 2px solid #cbd5e1;
+    border-radius: 15px;
+    padding: 13px 15px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .opt-btn:active { transform: scale(0.985); }
+  .opt-btn.correct {
+    background: #dcfce7;
+    border-color: #16a34a;
+    color: #14532d;
+  }
+  .opt-btn.wrong {
+    background: #ffe4e6;
+    border-color: #e11d48;
+    color: #881337;
+  }
+  .exp-box {
+    margin-top: 14px;
+    padding: 13px 14px;
+    border-radius: 14px;
+    background: #fffbeb;
+    border: 2px solid #fbbf24;
+    color: #78350f;
+    font-size: 14px;
+    line-height: 1.5;
+    display: none;
+  }
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .btn {
+    flex: 1;
+    border: none;
+    border-radius: 15px;
+    padding: 13px 15px;
+    font-size: 15.5px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-go {
+    background: linear-gradient(90deg, #2563eb, #ec4899);
+    color: #fff;
+    box-shadow: 0 8px 18px rgba(37,99,235,0.28);
+  }
+  .btn-alt {
+    background: #e2e8f0;
+    color: #0f172a;
+  }
+  .center { text-align: center; }
+  .hero { font-size: 26px; margin: 8px 0; color: #1e1b4b; }
+  .muted { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    margin: 16px 0;
+  }
+  .stat {
+    background: linear-gradient(180deg, #f0f9ff, #fdf2f8);
+    border: 2px solid #e0e7ff;
+    border-radius: 15px;
+    padding: 12px 8px;
+  }
+  .stat strong { display: block; font-size: 21px; color: #db2777; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span class="badge b-q" id="qCounter">Câu 1/40</span>
+    <span class="badge b-t" id="timerBadge">⏱ 45:00</span>
+    <span class="badge b-s" id="streakBadge">🔥 0</span>
+    <span class="badge b-p" id="scoreBadge">0 đ</span>
+    <div style="display:flex;gap:5px;">
+      <button class="ctl-btn" id="bgmBtn" onclick="toggleBgm()">🎵 Nhạc</button>
+      <button class="ctl-btn" id="sfxBtn" onclick="toggleSfx()">🔊</button>
+    </div>
+  </div>
+
+  <div class="tabs-bar" id="tabsBar"></div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+
+  <div class="card" id="startScreen">
+    <div class="center">
+      <div class="sec-tag">TIẾNG ANH 12 • UNIT 4 &amp; UNIT 5 • BẢN v3</div>
+      <h1 class="hero">🌈 Đấu Trường Mã Đề 1201</h1>
+      <p class="muted">Giao diện tươi sáng, <b>chia tab theo từng phần</b> để đỡ ngợp, có <b>nhạc nền vui nhộn (Web Audio)</b> bật/tắt dễ dàng, đồng hồ 45 phút và đủ 5 đoạn văn chạy mượt trên <b>iOS &amp; Android</b>.</p>
+      <div class="stats">
+        <div class="stat"><strong>40</strong><span class="muted" style="font-size:12px">Câu hỏi</span></div>
+        <div class="stat"><strong>6 Tab</strong><span class="muted" style="font-size:12px">Theo chuyên đề</span></div>
+        <div class="stat"><strong>45:00</strong><span class="muted" style="font-size:12px">Đếm ngược</span></div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-go" onclick="startSession('all', false)">Bắt đầu ngay</button>
+        <button class="btn btn-alt" onclick="startSession('all', true)">Trộn câu</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="quizScreen" style="display:none;">
+    <div class="passage-box" id="passageBox" style="display:none;">
+      <div class="passage-head" onclick="togglePassage()">
+        <span id="passageTitle">📖 ĐOẠN VĂN</span>
+        <span id="passageToggle">Thu gọn ▲</span>
+      </div>
+      <div class="passage-body" id="passageBody"></div>
+    </div>
+    <div class="sec-tag" id="secTag"></div>
+    <p class="q-text" id="qText"></p>
+    <div class="opts" id="optsBox"></div>
+    <div class="exp-box" id="expBox"></div>
+    <div class="actions">
+      <button class="btn btn-go" id="nextBtn" style="display:none;" onclick="nextQuestion()">Câu tiếp theo →</button>
+    </div>
+  </div>
+
+  <div class="card" id="endScreen" style="display:none;">
+    <div class="center">
+      <div class="sec-tag" id="endTag">HOÀN THÀNH</div>
+      <h2 class="hero" id="rankTitle"></h2>
+      <p class="muted" id="rankSub"></p>
+      <div class="stats">
+        <div class="stat"><strong id="finalCorrect">0/40</strong><span class="muted" style="font-size:12px">Câu đúng</span></div>
+        <div class="stat"><strong id="finalScore">0</strong><span class="muted" style="font-size:12px">Tổng điểm</span></div>
+        <div class="stat"><strong id="finalTime">00:00</strong><span class="muted" style="font-size:12px">Thời gian dùng</span></div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-go" onclick="startSession(currentTab, false)">Làm lại tab này</button>
+        <button class="btn btn-alt" onclick="startSession('all', true)">Thi lại 40 câu</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const TABS = [{"key": "all", "label": "Tất cả (40)"}, {"key": "leaflet", "label": "Leaflet (1–6)"}, {"key": "reading1", "label": "Reading 1 (7–16)"}, {"key": "reading2", "label": "Reading 2 (17–24)"}, {"key": "announce", "label": "Thông báo (25–30)"}, {"key": "arrange", "label": "Sắp xếp (31–35)"}, {"key": "cloze", "label": "Cloze (36–40)"}];
+const PASSAGES = {"p1": {"title": "SUSTAINABLE URBAN RENEWAL INITIATIVE", "html": "<p>As rapid urbanisation accelerates globally, modern metropolises face unprecedented challenges including severe housing shortages, traffic congestion, and environmental degradation. The City Council insists that municipal authorities <b>(1) _____</b> comprehensive strategies to mitigate these pressing issues. Through the Sustainable Urban Renewal Initiative, we aim to transform underdeveloped districts into vibrant, green neighborhoods. Urban planners are prioritizing high-density residential developments alongside <b>(2) _____</b> infrastructure to reduce commuting times and carbon emissions. It is imperative that local residents <b>(3) _____</b> in public consultation workshops to voice their concerns and contribute innovative ideas. By integrating smart energy grids and transit-oriented designs, city leaders hope to foster a highly <b>(4) _____</b> urban environment for future generations. Community volunteers are encouraged to take the initiative and sign <b>(5) _____</b> local environmental watch programs. If we work together efficiently, we will succeed in turning our city into a <b>(6) _____</b> model of sustainable development.</p>"}, "p2": {"title": "THE EVOLUTION OF REMOTE WORK AND HYBRID LABOR MARKETS", "html": "<p>The global labor market has undergone an unprecedented transformation in recent years, driven by rapid technological innovation and shifting workforce expectations. The traditional model of fixed nine-to-five office schedules is increasingly being replaced by flexible, hybrid working arrangements. <b>[I]</b> Remote work technologies have granted employees greater <u>autonomy</u> over their daily schedules while enabling corporations to tap into international talent pools without geographic constraints. <b>[II]</b></p><p>However, the widespread transition to hybrid structures presents a unique set of organizational challenges. While eliminating daily commutes significantly enhances work-life balance for many professionals, <u>it</u> can also blur the boundaries between personal life and occupational duties. <b>[III]</b> Employees frequently report feelings of digital fatigue and professional isolation when face-to-face interactions are reduced. Consequently, modern corporate leaders must adopt empathetic management strategies to maintain team cohesion and prevent employee burnout in virtual environments.</p><p>Furthermore, the shift toward flexible working has disrupted traditional commercial real estate and urban economies. Many multinational corporations are <u>downsizing</u> their physical corporate headquarters in metropolitan centers, opting instead for smaller collaborative hubs. <b>[IV]</b> This corporate decentralization has spurred economic growth in suburban and rural areas, as remote workers relocate away from high-cost urban centers. At the same time, it forces urban planners to rethink public transit, commercial zoning, and local service economies.</p><p>Ultimately, the long-term viability of hybrid labor markets depends on continuous workforce upskilling and robust digital infrastructure. As artificial intelligence and automated systems take over routine administrative tasks, human workers must cultivate high-level cognitive, creative, and interpersonal skills. Organizations that invest in comprehensive employee training while fostering an inclusive, flexible culture will undoubtedly lead the global economy in the decades ahead.</p>"}, "p3": {"title": "SMART URBAN PLANNING AND SECONDARY CITIES", "html": "<p><b>(1)</b> For decades, urban development strategies centered almost exclusively on capital metropolises, leading to excessive population density and strained public resources. Recently, international development organizations have advocated a paradigm shift: diverting investments toward secondary cities. Secondary cities—medium-sized urban centers with populations ranging from several hundred thousand to two million—offer viable strategic alternatives. By upgrading transportation networks, digital connectivity, and industrial zones in these secondary hubs, national governments can effectively <u>alleviate</u> pressure on overloaded primary megacities.</p><p><b>(2)</b> Furthermore, secondary cities often possess distinct competitive advantages regarding environmental sustainability and social cohesion. Because <u>their</u> urban footprints are relatively compact, municipal planners can implement transit-oriented development more swiftly and cost-effectively than in sprawling megacities. Residents in secondary cities typically report higher satisfaction rates regarding air quality, green spaces, and community safety. Crucially, housing prices in these regional hubs remain significantly more affordable, enabling young professionals and families to attain financial security without enduring <u>exorbitant</u> living costs.</p><p><b>(3)</b> Nonetheless, expanding secondary cities is not without substantial hurdles. Local administrative bodies in smaller municipalities frequently suffer from institutional capacity constraints and insufficient tax revenues. To overcome these financial deficits, central governments must establish equitable revenue-sharing mechanisms and foster public-private partnerships. By empowering local governance and fostering targeted industrial specialization, secondary cities can emerge as robust economic engines that drive balanced regional prosperity.</p>"}, "p4": {"title": "ANNOUNCEMENT: ANNUAL WORKFORCE PERFORMANCE APPRAISAL & PROMOTION CYCLE", "html": "<p>The Human Resources Department hereby announces the commencement of the 2026 Annual Performance Appraisal. <b>(25) _____</b> company policy, all full-time and part-time staff members who have completed at least six months of service are required to participate in this evaluation process. Department managers will evaluate employee <b>(26) _____</b> based on key performance indicators, teamwork, and leadership potential. Over the past year, several outstanding initiatives <b>(27) _____</b> by our dedicated staff, contributing to a 20% increase in overall productivity. High-performing employees who receive top ratings will be eligible for a generous financial <b>(28) _____</b> as well as priority consideration for executive promotion. All team members are encouraged to submit their self-assessment forms, <b>(29) _____</b> their key achievements during the past year. Please ensure that all documentation is submitted prior to November 15th, <b>(30) _____</b> late submissions may delay final promotion decisions.</p>"}, "p5": {"title": "SMART CITIES AND THE FUTURE OF URBAN INFRASTRUCTURE", "html": "<p>In an era defined by rapid technological advancement and climate urgency, urban planners are redefining municipal development models. Traditional city management relied heavily on reactive decision-making, <b>(36) _____</b>. Today, modern smart cities leverage Internet of Things (IoT) sensors and predictive artificial intelligence algorithms to optimize everyday urban operations. City officials insist that real-time data collection <b>(37) _____</b>. For example, smart traffic light systems adjust signal timings dynamically based on live congestion patterns, thereby reducing vehicle idling times and greenhouse gas emissions. <b>(38) _____</b>. By installing intelligent sensors across water supply networks, municipal engineers can detect pipeline leaks instantly before catastrophic structural damage occurs. Furthermore, experts emphasize that citizen participation <b>(39) _____</b>. Interactive mobile platforms allow urban residents to report infrastructural hazards directly to city departments. Ultimately, transforming conventional urban areas into resilient smart cities requires not only massive financial investments, <b>(40) _____</b>.</p>"}};
+const RAW_QUESTIONS = [{"id": 1, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (1) and choose the best option:", "opts": ["A. adopt", "B. adopted", "C. adopting", "D. to adopt"], "ans": 0, "exp": "Thức giả định (subjunctive) sau 'insist that + S + V nguyên mẫu không to' → adopt."}, {"id": 2, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (2) and choose the best option:", "opts": ["A. well-planned", "B. plan-well", "C. planning-well", "D. well-planner"], "ans": 0, "exp": "Tính từ ghép đứng trước danh từ 'infrastructure' → well-planned."}, {"id": 3, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (3) and choose the best option:", "opts": ["A. participate", "B. participated", "C. participating", "D. to participate"], "ans": 0, "exp": "Thức giả định sau 'It is imperative that + S + V nguyên mẫu' → participate."}, {"id": 4, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (4) and choose the best option:", "opts": ["A. liveable", "B. livelihood", "C. liveliness", "D. liver"], "ans": 0, "exp": "Sau trạng từ 'highly' cần tính từ bổ nghĩa cho 'urban environment' → liveable (đáng sống)."}, {"id": 5, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (5) and choose the best option:", "opts": ["A. up for", "B. out of", "C. away with", "D. down on"], "ans": 0, "exp": "Cụm động từ 'sign up for' nghĩa là đăng ký tham gia."}, {"id": 6, "tab": "leaflet", "sec": "Leaflet • Đọc tờ rơi", "pid": "p1", "q": "Read blank (6) and choose the best option:", "opts": ["A. groundbreaking", "B. groundbroken", "C. breakground", "D. groundbreak"], "ans": 0, "exp": "Tính từ ghép 'groundbreaking' nghĩa là đột phá, tiên phong."}, {"id": 7, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "Look at the four squares [I], [II], [III], and [IV] in the passage. Where does the following sentence best fit?\n\"Furthermore, asynchronous communication tools allow cross-border teams to collaborate effectively across multiple time zones.\"", "opts": ["A. [I]", "B. [II]", "C. [III]", "D. [IV]"], "ans": 1, "exp": "Đoạn 1 nói về lợi ích làm việc từ xa & kết nối đội ngũ quốc tế; [II] nối mạch 'Furthermore...' hợp lý nhất."}, {"id": 8, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "The word \"autonomy\" in paragraph 1 is CLOSEST in meaning to ____.", "opts": ["A. dependence", "B. independence", "C. restriction", "D. obligation"], "ans": 1, "exp": "'autonomy' (tính tự chủ) đồng nghĩa với 'independence' (sự độc lập)."}, {"id": 9, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "The word \"it\" in paragraph 2 refers to ____.", "opts": ["A. hybrid structure", "B. occupational duty", "C. daily commute", "D. work-life balance"], "ans": 0, "exp": "Chủ ngữ chính của câu trước là mô hình làm việc kết hợp (hybrid structure)."}, {"id": 10, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "Which of the following is NOT mentioned in paragraph 2 as a potential drawback of remote work?", "opts": ["A. Digital fatigue among employees", "B. Blurring of work and personal life", "C. Increase in commuting expenses", "D. Sense of professional isolation"], "ans": 2, "exp": "Đoạn 2 không nhắc đến việc tăng chi phí đi lại."}, {"id": 11, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "Which of the following best summarizes the main idea of paragraph 2?", "opts": ["A. The administrative costs of installing remote work software in corporations.", "B. The necessity of empathetic leadership to address isolation and burnout in hybrid models.", "C. The psychological benefits of eliminating daily commutes for office workers.", "D. The technical procedures for organizing virtual team meetings effectively."], "ans": 1, "exp": "Đoạn 2 nêu thách thức cô lập/kiệt sức và nhấn mạnh vai trò lãnh đạo thấu cảm."}, {"id": 12, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "The word \"downsizing\" in paragraph 3 is OPPOSITE in meaning to ____.", "opts": ["A. reducing", "B. expanding", "C. relocating", "D. maintaining"], "ans": 1, "exp": "'downsizing' (thu nhỏ quy mô) trái nghĩa với 'expanding' (mở rộng)."}, {"id": 13, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "According to paragraph 3, how has remote work impacted metropolitan centers?", "opts": ["A. It has increased the demand for large physical office spaces.", "B. It has led corporations to reduce the size of their physical headquarters.", "C. It has caused a complete collapse of suburban public transit networks.", "D. It has forced all commercial businesses to move to rural villages."], "ans": 1, "exp": "Nhiều tập đoàn thu hẹp trụ sở vật lý tại đô thị lớn."}, {"id": 14, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "Which of the following best restates the sentence: \"As artificial intelligence and automated systems take over routine administrative tasks, human workers must cultivate high-level cognitive, creative, and interpersonal skills\" (Paragraph 4)?", "opts": ["A. Automation requires workers to focus exclusively on manual administrative duties.", "B. The rise of AI means human workers no longer need to develop creative skills.", "C. Because AI handles repetitive tasks, employees need to enhance creative and interpersonal abilities.", "D. Human workers should replace AI systems by learning routine administrative procedures."], "ans": 2, "exp": "AI đảm nhận việc lặp lại nên con người cần phát triển kỹ năng sáng tạo và giao tiếp."}, {"id": 15, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "What can be inferred from the passage about companies in the future labor market?", "opts": ["A. Companies that enforce rigid nine-to-five office presence will outperform competitors.", "B. Organizations investing in employee upskilling and flexible culture will achieve sustained success.", "C. Multinational firms will completely eliminate physical offices and operate entirely without management.", "D. Public transit systems in big cities will become entirely obsolete due to remote work."], "ans": 1, "exp": "Câu kết đoạn 4 khẳng định tổ chức đầu tư đào tạo & văn hóa linh hoạt sẽ dẫn đầu."}, {"id": 16, "tab": "reading1", "sec": "Reading 1 • Remote Work", "pid": "p2", "q": "Which of the following best summarizes the entire passage?", "opts": ["A. A detailed analysis of real estate investment trends in major metropolitan areas.", "B. An examination of how remote work transforms labor markets, corporate management, and workforce skills.", "C. A historical review of office technology developments over the past century.", "D. A guide for employees on how to request salary increases during virtual performance reviews."], "ans": 1, "exp": "Bao quát cả thị trường lao động, quản trị doanh nghiệp và kỹ năng nhân lực."}, {"id": 17, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "Which of the following is NOT mentioned in paragraph (1) as a challenge faced by primary capital metropolises?", "opts": ["A. Excessive population density", "B. Strained public resources", "C. Overloaded transportation networks", "D. Lack of international airport hubs"], "ans": 3, "exp": "Đoạn 1 không đề cập đến việc thiếu sân bay quốc tế."}, {"id": 18, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "The word \"exorbitant\" in paragraph (2) is CLOSEST in OPPOSITE meaning to ____.", "opts": ["A. reasonable", "B. extravagant", "C. excessive", "D. outrageous"], "ans": 0, "exp": "'exorbitant' (đắt đỏ cắt cổ) trái nghĩa với 'reasonable' (hợp lý)."}, {"id": 19, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "The word \"their\" in paragraph (2) refers to ____.", "opts": ["A. secondary cities", "B. sprawling megacities", "C. municipal planners", "D. international organizations"], "ans": 0, "exp": "'their urban footprints' chỉ quy mô đô thị của secondary cities."}, {"id": 20, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "The word \"alleviate\" in paragraph (1) is CLOSEST in meaning to ____.", "opts": ["A. relieve", "B. intensify", "C. aggravate", "D. prolong"], "ans": 0, "exp": "'alleviate' (làm dịu, giảm bớt) đồng nghĩa với 'relieve'."}, {"id": 21, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "Which of the following best paraphrases the sentence: \"By empowering local governance and fostering targeted industrial specialization, secondary cities can emerge as robust economic engines\" (Paragraph 3)?", "opts": ["A. Strengthening local administration and developing specific industries will transform secondary cities into strong economic hubs.", "B. Secondary cities must rely entirely on central government subsidies to survive economic competition.", "C. Transferring industrial factories to rural areas will eliminate all local governance constraints.", "D. Limiting local administrative autonomy ensures that secondary cities maintain low taxation rates."], "ans": 0, "exp": "Diễn đạt sát nghĩa nhất với cấu trúc và ý của câu gốc."}, {"id": 22, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "According to paragraph (2), why can transit-oriented development be implemented more swiftly in secondary cities?", "opts": ["A. Because their urban footprints are relatively compact.", "B. Because they receive unlimited funding from international banks.", "C. Because residents do not require public transportation networks.", "D. Because property values are higher than in primary capital cities."], "ans": 0, "exp": "Quy mô đô thị gọn hơn giúp triển khai giao thông công cộng nhanh và tiết kiệm hơn."}, {"id": 23, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "Which paragraph outlines the financial and institutional hurdles faced by local municipal bodies?", "opts": ["A. Paragraph (1)", "B. Paragraph (2)", "C. Paragraph (3)", "D. None of the paragraphs"], "ans": 2, "exp": "Đoạn (3) nêu hạn chế năng lực thể chế và nguồn thu thuế."}, {"id": 24, "tab": "reading2", "sec": "Reading 2 • Secondary Cities", "pid": "p3", "q": "Which paragraph primarily highlights the quality-of-life benefits and affordability of secondary cities?", "opts": ["A. Paragraph (1)", "B. Paragraph (2)", "C. Paragraph (3)", "D. None of the paragraphs"], "ans": 1, "exp": "Đoạn (2) nói về chất lượng sống, không khí, không gian xanh và chi phí nhà ở hợp lý."}, {"id": 25, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (25) and choose the best option:", "opts": ["A. In accordance with", "B. On behalf of", "C. In addition to", "D. With regard to"], "ans": 0, "exp": "'In accordance with' = theo đúng (chính sách công ty)."}, {"id": 26, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (26) and choose the best option:", "opts": ["A. competent", "B. competence", "C. competently", "D. competencies"], "ans": 1, "exp": "'employee competence' (năng lực nhân viên)."}, {"id": 27, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (27) and choose the best option:", "opts": ["A. have been executed", "B. executed", "C. were executing", "D. will execute"], "ans": 0, "exp": "Dấu hiệu 'Over the past year' + nghĩa bị động → have been executed."}, {"id": 28, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (28) and choose the best option:", "opts": ["A. remuneration", "B. expenditure", "C. liability", "D. overhead"], "ans": 0, "exp": "'remuneration' = thù lao/đãi ngộ tài chính."}, {"id": 29, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (29) and choose the best option:", "opts": ["A. demonstrating", "B. demonstrated", "C. to demonstrate", "D. demonstration"], "ans": 0, "exp": "Mệnh đề phân từ chủ động bổ nghĩa cho hành động nộp biểu mẫu → demonstrating."}, {"id": 30, "tab": "announce", "sec": "Announcement • Thông báo", "pid": "p4", "q": "Read blank (30) and choose the best option:", "opts": ["A. provided that", "B. as", "C. unless", "D. in order that"], "ans": 1, "exp": "'as' ở đây nghĩa là 'vì/bởi vì'."}, {"id": 31, "tab": "arrange", "sec": "Sắp xếp câu", "pid": null, "q": "Arrange the sentences to make a meaningful conversation:\na. I agree. Moving to a megacity offers better career opportunities, but overcrowding can be overwhelming.\nb. Have you read the recent report on rapid urbanisation in Southeast Asia?\nc. Exactly. That's why urban planners recommend investing in secondary cities to balance population growth.\nd. Yes, I have. It highlights how fast-growing cities are struggling with housing shortages.\ne. That makes total sense! It would improve the quality of life for residents across all regions.", "opts": ["A. b - d - a - c - e", "B. b - a - d - c - e", "C. d - b - a - c - e", "D. b - d - c - a - e"], "ans": 0, "exp": "Hỏi (b) → Trả lời (d) → Đồng tình & nêu vấn đề (a) → Giải pháp (c) → Phản hồi (e)."}, {"id": 32, "tab": "arrange", "sec": "Sắp xếp câu", "pid": null, "q": "Arrange the sentences to make a formal email proposal:\na. We propose introducing a hybrid work model allowing employees to work remotely two days per week.\nb. I am writing to propose an initiative to enhance employee satisfaction and work-life balance in our department.\nc. Thank you for considering this proposal, and I look forward to discussing it further in our next management meeting.\nd. Research indicates that flexible working options boost productivity while reducing office overhead expenses.\ne. To ensure seamless workflow, team members will use collaborative software to coordinate project deadlines.", "opts": ["A. b - a - d - e - c", "B. b - d - a - e - c", "C. a - b - d - e - c", "D. b - a - e - d - c"], "ans": 0, "exp": "Mở thư (b) → Đề xuất (a) → Cơ sở nghiên cứu (d) → Cách vận hành (e) → Kết thư (c)."}, {"id": 33, "tab": "arrange", "sec": "Sắp xếp câu", "pid": null, "q": "Arrange the sentences to make a meaningful paragraph:\na. For instance, high density allows municipal transit systems to operate far more efficiently than in rural areas.\nb. Rapid urbanisation presents distinct economic advantages despite creating undeniable environmental infrastructure strains.\nc. In conclusion, smart city management can maximize these economic benefits while mitigating environmental impacts.\nd. First, concentrating populations in urban centers fosters economies of scale and accelerates technological innovation.\ne. Additionally, centralized markets enable businesses to access a diverse pool of skilled labor effortlessly.", "opts": ["A. b - d - a - e - c", "B. b - a - d - e - c", "C. d - b - a - e - c", "D. b - d - e - a - c"], "ans": 0, "exp": "Câu chủ đề (b) → Ý 1 (d) → Ví dụ (a) → Ý bổ sung (e) → Kết luận (c)."}, {"id": 34, "tab": "arrange", "sec": "Sắp xếp câu", "pid": null, "q": "Arrange the sentences to make a short conversation:\na. I'm reading an article about how artificial intelligence is changing the nature of workplace jobs.\nb. Hi Minh! What are you researching so intently on your laptop?\nc. That sounds fascinating! AI will definitely automate routine tasks and create demand for new technical skills.", "opts": ["A. b - a - c", "B. a - b - c", "C. c - a - b", "D. b - c - a"], "ans": 0, "exp": "Chào & hỏi (b) → Trả lời (a) → Nhận xét (c)."}, {"id": 35, "tab": "arrange", "sec": "Sắp xếp câu", "pid": null, "q": "Arrange the sentences to make a meaningful paragraph:\na. Consequently, rural-to-urban migration continues to accelerate across developing nations worldwide.\nb. Many rural residents decide to relocate to major metropolitan hubs in search of higher wages and modern healthcare.\nc. Industrial growth in large cities creates thousands of employment opportunities every year.\nd. However, this massive population influx often outpaces the city's capacity to provide affordable housing.\ne. Therefore, municipal governments must implement targeted policies to support newly arrived urban migrants.", "opts": ["A. c - b - a - d - e", "B. c - a - b - d - e", "C. b - c - a - d - e", "D. c - b - d - a - e"], "ans": 0, "exp": "Nguyên nhân (c) → Hệ quả di cư (b, a) → Thách thức (d) → Giải pháp chính sách (e)."}, {"id": 36, "tab": "cloze", "sec": "Cloze • Smart Cities", "pid": "p5", "q": "Read blank (36) and choose the best option:", "opts": ["A. which frequently led to prolonged traffic gridlocks and severe inefficiency in public services", "B. that had rarely resulted in any noticeable challenges for municipal transportation departments", "C. where citizens always expressed complete satisfaction with municipal infrastructure allocation", "D. having completely eliminated all urban traffic congestion throughout metropolitan centers"], "ans": 0, "exp": "Mệnh đề quan hệ không xác định dùng 'which' chỉ hậu quả của quản lý thụ động."}, {"id": 37, "tab": "cloze", "sec": "Cloze • Smart Cities", "pid": "p5", "q": "Read blank (37) and choose the best option:", "opts": ["A. be integrated into all public transportation systems to enhance operational efficiency", "B. was being ignored by municipal architects who preferred traditional building materials", "C. to be restricted exclusively to private commercial corporations for profit generation", "D. is resulting in widespread public disapproval across all residential neighborhoods"], "ans": 0, "exp": "Thức giả định sau 'insist that' + bị động → be integrated."}, {"id": 38, "tab": "cloze", "sec": "Cloze • Smart Cities", "pid": "p5", "q": "Read blank (38) and choose the best option:", "opts": ["A. A similar digital transformation is taking place within municipal water management infrastructure", "B. However, smart technology has proven completely useless in reducing municipal energy expenditure", "C. Traditional coal-fired power plants continue to dominate energy production in futuristic cities", "D. Rural communities are consequently abandoning agricultural practices to build smart sensor networks"], "ans": 0, "exp": "Câu chuyển ý nối mạch giao thông thông minh sang hệ thống cấp nước thông minh."}, {"id": 39, "tab": "cloze", "sec": "Cloze • Smart Cities", "pid": "p5", "q": "Read blank (39) and choose the best option:", "opts": ["A. remains vital for ensuring that technological innovations align with community needs", "B. should be strictly discouraged by municipal authorities to maintain administrative secrecy", "C. has zero influence on how smart city developers design future public transportation hubs", "D. will cause unprecedented delays in repairing public road networks and sewage systems"], "ans": 0, "exp": "Phù hợp ngữ cảnh nhấn mạnh vai trò gắn kết cộng đồng của đô thị thông minh."}, {"id": 40, "tab": "cloze", "sec": "Cloze • Smart Cities", "pid": "p5", "q": "Read blank (40) and choose the best option:", "opts": ["A. but also a sustained commitment to equitable governance and digital inclusivity", "B. nor a willingness among municipal leaders to adopt innovative technology solutions", "C. and ignoring the socioeconomic disparities present in informal urban settlements", "D. so that city authorities can privatize all essential public utilities without regulation"], "ans": 0, "exp": "Cấu trúc tương quan 'not only ..., but also ...'."}];
+
+const TOTAL_SECONDS = 45 * 60;
+let timeLeft = TOTAL_SECONDS;
+let timerId = null;
+let currentTab = 'all';
+let deck = [];
+let idx = 0;
+let score = 0;
+let correctCount = 0;
+let streak = 0;
+let maxStreak = 0;
+let answered = false;
+let passageOpen = true;
+
+// Web Audio: nhạc nền vui nhộn + hiệu ứng đúng/sai (tương thích iOS/Android sau chạm)
+let audioCtx = null;
+let bgmOn = false;
+let sfxOn = true;
+let bgmTimer = null;
+let noteStep = 0;
+const MELODY = [523.25, 659.25, 783.99, 659.25, 587.33, 783.99, 880.0, 783.99];
+
+function ensureAudio() {
+  if (!audioCtx) {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (Ctx) audioCtx = new Ctx();
+  }
+  if (audioCtx && audioCtx.state === 'suspended') {
+    audioCtx.resume().catch(() => {});
+  }
+}
+
+function playSfx(ok) {
+  if (!sfxOn) return;
+  try {
+    ensureAudio();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.type = ok ? 'triangle' : 'sawtooth';
+    osc.frequency.setValueAtTime(ok ? 587.33 : 220, audioCtx.currentTime);
+    if (ok) osc.frequency.setValueAtTime(880, audioCtx.currentTime + 0.09);
+    gain.gain.setValueAtTime(0.11, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.25);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.26);
+  } catch (e) {}
+}
+
+function startBgmLoop() {
+  clearInterval(bgmTimer);
+  bgmTimer = setInterval(() => {
+    if (!bgmOn || !audioCtx) return;
+    try {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(MELODY[noteStep % MELODY.length], audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + 0.28);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.3);
+      noteStep++;
+    } catch (e) {}
+  }, 340);
+}
+
+function toggleBgm() {
+  ensureAudio();
+  bgmOn = !bgmOn;
+  const btn = document.getElementById('bgmBtn');
+  btn.textContent = bgmOn ? '🎵 Đang phát' : '🎵 Nhạc';
+  btn.classList.toggle('off', !bgmOn);
+  if (bgmOn) startBgmLoop();
+  else clearInterval(bgmTimer);
+}
+
+function toggleSfx() {
+  sfxOn = !sfxOn;
+  const btn = document.getElementById('sfxBtn');
+  btn.textContent = sfxOn ? '🔊' : '🔇';
+  btn.classList.toggle('off', !sfxOn);
+}
+
+function renderTabs() {
+  const bar = document.getElementById('tabsBar');
+  bar.innerHTML = '';
+  TABS.forEach(t => {
+    const btn = document.createElement('button');
+    btn.className = 'tab-btn' + (t.key === currentTab ? ' active' : '');
+    btn.textContent = t.label;
+    btn.onclick = () => startSession(t.key, false);
+    bar.appendChild(btn);
+  });
+}
+
+function fmtTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+
+function startTimerOnce() {
+  if (timerId) return;
+  timerId = setInterval(() => {
+    timeLeft--;
+    updateTimerUI();
+    if (timeLeft <= 0) {
+      clearInterval(timerId);
+      timerId = null;
+      showEnd(true);
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const el = document.getElementById('timerBadge');
+  el.textContent = `⏱ ${fmtTime(Math.max(0, timeLeft))}`;
+  el.classList.toggle('warn', timeLeft <= 300);
+}
+
+function togglePassage() {
+  passageOpen = !passageOpen;
+  document.getElementById('passageBody').style.display = passageOpen ? 'block' : 'none';
+  document.getElementById('passageToggle').textContent = passageOpen ? 'Thu gọn ▲' : 'Mở đoạn văn ▼';
+}
+
+function startSession(tabKey, shuffle) {
+  ensureAudio();
+  currentTab = tabKey;
+  renderTabs();
+  deck = tabKey === 'all' ? RAW_QUESTIONS.slice() : RAW_QUESTIONS.filter(q => q.tab === tabKey);
+  if (shuffle) {
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+  }
+  idx = 0; score = 0; correctCount = 0; streak = 0; maxStreak = 0; passageOpen = true;
+  document.getElementById('startScreen').style.display = 'none';
+  document.getElementById('endScreen').style.display = 'none';
+  document.getElementById('quizScreen').style.display = 'block';
+  startTimerOnce();
+  updateHud();
+  renderQuestion();
+}
+
+function updateHud() {
+  document.getElementById('qCounter').textContent = `Câu ${Math.min(idx + 1, deck.length)}/${deck.length}`;
+  document.getElementById('streakBadge').textContent = `🔥 ${streak}`;
+  document.getElementById('scoreBadge').textContent = `${score} đ`;
+  document.getElementById('progressBar').style.width = `${(idx / deck.length) * 100}%`;
+  updateTimerUI();
+}
+
+function renderQuestion() {
+  answered = false;
+  const item = deck[idx];
+  const pBox = document.getElementById('passageBox');
+  if (item.pid && PASSAGES[item.pid]) {
+    pBox.style.display = 'block';
+    document.getElementById('passageTitle').textContent = `📖 ${PASSAGES[item.pid].title}`;
+    document.getElementById('passageBody').innerHTML = PASSAGES[item.pid].html;
+    document.getElementById('passageBody').style.display = passageOpen ? 'block' : 'none';
+    document.getElementById('passageToggle').textContent = passageOpen ? 'Thu gọn ▲' : 'Mở đoạn văn ▼';
+  } else {
+    pBox.style.display = 'none';
+  }
+  document.getElementById('secTag').textContent = `Câu #${item.id} • ${item.sec}`;
+  document.getElementById('qText').textContent = item.q;
+  const optsBox = document.getElementById('optsBox');
+  optsBox.innerHTML = '';
+  item.opts.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    btn.textContent = opt;
+    btn.onclick = () => pickOption(i, btn);
+    optsBox.appendChild(btn);
+  });
+  const expBox = document.getElementById('expBox');
+  expBox.style.display = 'none';
+  expBox.textContent = '';
+  document.getElementById('nextBtn').style.display = 'none';
+}
+
+function pickOption(choice, btn) {
+  if (answered) return;
+  answered = true;
+  const item = deck[idx];
+  const buttons = document.querySelectorAll('.opt-btn');
+  buttons.forEach((b, i) => {
+    b.disabled = true;
+    if (i === item.ans) b.classList.add('correct');
+  });
+  const expBox = document.getElementById('expBox');
+  if (choice === item.ans) {
+    correctCount++;
+    streak++;
+    if (streak > maxStreak) maxStreak = streak;
+    const bonus = streak >= 3 ? 5 : 0;
+    score += 10 + bonus;
+    playSfx(true);
+    expBox.innerHTML = `<b>🎉 Chính xác!</b> (+${10 + bonus} điểm) — ${item.exp}`;
+  } else {
+    btn.classList.add('wrong');
+    streak = 0;
+    playSfx(false);
+    expBox.innerHTML = `<b>💡 Chưa đúng.</b> Đáp án: <b>${item.opts[item.ans]}</b> — ${item.exp}`;
+  }
+  expBox.style.display = 'block';
+  updateHud();
+  const nextBtn = document.getElementById('nextBtn');
+  nextBtn.style.display = 'block';
+  nextBtn.textContent = idx === deck.length - 1 ? 'Xem tổng kết 🏆' : 'Câu tiếp theo →';
+}
+
+function nextQuestion() {
+  idx++;
+  if (idx >= deck.length) {
+    showEnd(false);
+  } else {
+    updateHud();
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function showEnd(timeUp) {
+  document.getElementById('progressBar').style.width = '100%';
+  document.getElementById('quizScreen').style.display = 'none';
+  document.getElementById('endScreen').style.display = 'block';
+  document.getElementById('endTag').textContent = timeUp ? '⏰ HẾT GIỜ' : 'HOÀN THÀNH';
+  const pct = Math.round((correctCount / deck.length) * 100);
+  let title = 'Cố gắng thêm nhé!';
+  if (pct >= 85) title = '🏆 Quán Quân Đấu Trường!';
+  else if (pct >= 65) title = '🥈 Rất Xuất Sắc!';
+  else if (pct >= 50) title = '🥉 Đạt Yêu Cầu!';
+  document.getElementById('rankTitle').textContent = title;
+  document.getElementById('rankSub').textContent = `Chính xác ${pct}% (${correctCount}/${deck.length} câu) • Combo cao nhất: ${maxStreak}.`;
+  document.getElementById('finalCorrect').textContent = `${correctCount}/${deck.length}`;
+  document.getElementById('finalScore').textContent = score;
+  document.getElementById('finalTime').textContent = fmtTime(TOTAL_SECONDS - Math.max(0, timeLeft));
+}
+
+renderTabs();
+</script>
+</body>
+</html>
